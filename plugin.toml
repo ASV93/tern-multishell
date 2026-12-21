@@ -1,0 +1,10 @@
+schema = 1
+id = "multishell"
+name = "Multishell"
+version = "1.0.0"
+description = "Open Windows shells and Windows Terminal profiles in their own persistent tabs."
+icon = "terminal"
+locales = "locales"
+default_locale = "en"
+host = "host.luau"
+window = "window.luau"

@@ -1,0 +1,45 @@
+{
+  "manifest": {
+    "name": "Multishell",
+    "description": "Abre shells de Windows y perfiles de Windows Terminal en sus propias pestañas persistentes."
+  },
+  "commands": {
+    "open": "Nueva pestaña con otra shell…",
+    "refresh": "Actualizar shells de Windows y Windows Terminal"
+  },
+  "picker": {
+    "default": "Shell predeterminada de Tern",
+    "refresh": "Actualizar shells",
+    "placeholder": "Abrir una pestaña con…",
+    "action": "abrir"
+  },
+  "groups": {
+    "installed": "Shells instaladas"
+  },
+  "shells": {
+    "cmd": "Símbolo del sistema"
+  },
+  "errors": {
+    "picker": "No se ha podido abrir el selector de shells",
+    "discovery": "No se han podido recuperar las shells",
+    "discovery_timeout": "La búsqueda ha superado los 20 segundos.",
+    "discovery_catalog": "El descubrimiento no ha devuelto un catálogo válido",
+    "discovery_start": "No se ha podido iniciar el descubrimiento",
+    "discovery_partial": "No se han podido importar algunos perfiles",
+    "discovery_loading": "Buscando shells…"
+  },
+  "launch": {
+    "open_failed": "No se ha podido abrir el perfil",
+    "invalid_commandline": "La línea de comandos de Windows no es válida.",
+    "host_not_ready": "El módulo local de Multishell no está listo.",
+    "save_failed": "No se ha podido guardar la shell de esta pestaña"
+  },
+  "discovery": {
+    "cannot_enumerate_wsl": "No se han podido enumerar las distribuciones WSL: {detail}",
+    "unavailable_starting_directory": "Se omite el directorio inicial no disponible de «{name}»: {directory}",
+    "invalid_starting_directory": "Se omite el directorio inicial no válido de «{name}»: {directory}",
+    "unresolved_profile": "Se omite el perfil de Windows Terminal «{name}» porque no se ha podido resolver (origen: «{source}»).",
+    "cannot_read_profile": "No se ha podido leer un perfil de «{path}»: {detail}",
+    "cannot_read_settings": "No se ha podido leer la configuración de Windows Terminal «{path}»: {detail}"
+  }
+}

@@ -1,0 +1,5 @@
+tern.d.luau
+.test-*/
+tests/.discovery-*/
+tests/.test-*.luau
+target/

@@ -1,0 +1,45 @@
+{
+  "manifest": {
+    "name": "Multishell",
+    "description": "Open Windows shells and Windows Terminal profiles in their own persistent tabs."
+  },
+  "commands": {
+    "open": "New tab with another shell…",
+    "refresh": "Refresh Windows and Windows Terminal shells"
+  },
+  "picker": {
+    "default": "Tern default shell",
+    "refresh": "Refresh shells",
+    "placeholder": "Open a tab with…",
+    "action": "open"
+  },
+  "groups": {
+    "installed": "Installed shells"
+  },
+  "shells": {
+    "cmd": "Command Prompt"
+  },
+  "errors": {
+    "picker": "Could not open the shell picker",
+    "discovery": "Could not discover shells",
+    "discovery_timeout": "Discovery exceeded 20 seconds.",
+    "discovery_catalog": "Shell discovery did not return a valid catalog",
+    "discovery_start": "Could not start shell discovery",
+    "discovery_partial": "Some profiles could not be imported",
+    "discovery_loading": "Looking for shells…"
+  },
+  "launch": {
+    "open_failed": "Could not open the profile",
+    "invalid_commandline": "The Windows command line is invalid.",
+    "host_not_ready": "The local Multishell module is not ready.",
+    "save_failed": "Could not save this tab's shell"
+  },
+  "discovery": {
+    "cannot_enumerate_wsl": "Cannot enumerate WSL distributions: {detail}",
+    "unavailable_starting_directory": "Ignoring unavailable startingDirectory for '{name}': {directory}",
+    "invalid_starting_directory": "Ignoring invalid startingDirectory for '{name}': {directory}",
+    "unresolved_profile": "Skipping unresolved Windows Terminal profile '{name}' (source '{source}').",
+    "cannot_read_profile": "Cannot read a profile in '{path}': {detail}",
+    "cannot_read_settings": "Cannot read Windows Terminal settings '{path}': {detail}"
+  }
+}
